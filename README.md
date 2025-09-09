@@ -4,7 +4,6 @@ Fun Fact: I once debugged a 50-line error just by adding a semicolon
 Skills & Tools 
 
 ![Java](https://img.shields.io/badge/java-basic-yellow?style=for-the-badge)
-![Spring Boot](https://img.shields.io/badge/springboot-basic-purple?style=for-the-badge)
 ![MongoDB](https://img.shields.io/badge/mongodb-basic-pink?style=for-the-badge)
 ![Git](https://img.shields.io/badge/git-basic-blue?style=for-the-badge)
 ![Java Advanced](https://img.shields.io/badge/java-advanced-red?style=for-the-badge)
